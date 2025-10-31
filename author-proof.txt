@@ -1,0 +1,8 @@
+Author Verification: Ray Koonce
+Email: rayktkd@yahoo.com
+Date of creation: (GitHub will timestamp the commit)
+
+I, Ray Koonce, confirm that I created the file `future-message.txt` in this repository. 
+This commit, combined with the public timestamp on GitHub, acts as proof that I authored the message.
+
+Optional: You can add additional identifying info here (like location, project notes, etc.).
